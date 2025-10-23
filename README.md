@@ -1,3 +1,11 @@
+> **Note**
+> 
+> This repository is a fork of the original `JDropDownAlert` library. Since the original author has stopped maintenance and deleted the repository, this fork was created to provide a stable checkout point for our team and ensure continued availability via Swift Package Manager.
+> 
+> All credits for the original work go to the original author.
+
+---
+
 # JDropDownAlert
 
 ![Swift](https://img.shields.io/badge/Swift-5.0-orange.svg)
